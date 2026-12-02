@@ -1,0 +1,913 @@
+{
+ "depot": 0,
+ "coords": [
+  [
+   32.4,
+   15.1
+  ],
+  [
+   65.1,
+   7.2
+  ],
+  [
+   53.6,
+   36.6
+  ],
+  [
+   5.8,
+   50.7
+  ],
+  [
+   3.7,
+   43.4
+  ],
+  [
+   7.0,
+   9.1
+  ],
+  [
+   42.5,
+   82.7
+  ],
+  [
+   12.4,
+   22.3
+  ],
+  [
+   62.7,
+   94.8
+  ],
+  [
+   57.7,
+   39.7
+  ],
+  [
+   97.6,
+   4.7
+  ],
+  [
+   85.8,
+   29.0
+  ],
+  [
+   14.4,
+   11.8
+  ],
+  [
+   30.8,
+   81.6
+  ],
+  [
+   18.1,
+   58.2
+  ],
+  [
+   63.9,
+   37.2
+  ],
+  [
+   54.8,
+   6.3
+  ],
+  [
+   6.0,
+   20.6
+  ],
+  [
+   68.0,
+   42.8
+  ],
+  [
+   31.4,
+   58.6
+  ],
+  [
+   45.3,
+   30.0
+  ],
+  [
+   79.4,
+   69.9
+  ],
+  [
+   24.4,
+   57.4
+  ],
+  [
+   52.5,
+   87.5
+  ],
+  [
+   72.9,
+   28.8
+  ],
+  [
+   98.0,
+   11.8
+  ],
+  [
+   41.8,
+   75.7
+  ],
+  [
+   15.2,
+   48.9
+  ],
+  [
+   3.9,
+   66.8
+  ],
+  [
+   76.5,
+   57.3
+  ],
+  [
+   87.5,
+   31.4
+  ]
+ ],
+ "edges": [
+  [
+   0,
+   12,
+   22.12
+  ],
+  [
+   0,
+   20,
+   23.22
+  ],
+  [
+   0,
+   7,
+   24.95
+  ],
+  [
+   0,
+   16,
+   25.75
+  ],
+  [
+   1,
+   16,
+   11.75
+  ],
+  [
+   1,
+   24,
+   28.75
+  ],
+  [
+   1,
+   15,
+   38.53
+  ],
+  [
+   2,
+   9,
+   5.87
+  ],
+  [
+   2,
+   15,
+   12.37
+  ],
+  [
+   2,
+   20,
+   10.8
+  ],
+  [
+   3,
+   4,
+   9.19
+  ],
+  [
+   3,
+   27,
+   11.43
+  ],
+  [
+   3,
+   14,
+   18.7
+  ],
+  [
+   3,
+   28,
+   20.59
+  ],
+  [
+   4,
+   27,
+   15.89
+  ],
+  [
+   4,
+   14,
+   22.41
+  ],
+  [
+   5,
+   12,
+   8.79
+  ],
+  [
+   5,
+   17,
+   13.86
+  ],
+  [
+   5,
+   7,
+   14.36
+  ],
+  [
+   6,
+   26,
+   8.01
+  ],
+  [
+   6,
+   23,
+   11.65
+  ],
+  [
+   6,
+   13,
+   12.16
+  ],
+  [
+   6,
+   8,
+   25.3
+  ],
+  [
+   7,
+   17,
+   6.74
+  ],
+  [
+   7,
+   12,
+   13.15
+  ],
+  [
+   8,
+   23,
+   13.03
+  ],
+  [
+   8,
+   26,
+   31.63
+  ],
+  [
+   8,
+   21,
+   38.55
+  ],
+  [
+   9,
+   15,
+   8.43
+  ],
+  [
+   9,
+   18,
+   11.02
+  ],
+  [
+   9,
+   20,
+   17.72
+  ],
+  [
+   10,
+   25,
+   8.07
+  ],
+  [
+   10,
+   11,
+   31.47
+  ],
+  [
+   10,
+   30,
+   36.11
+  ],
+  [
+   11,
+   30,
+   3.66
+  ],
+  [
+   11,
+   24,
+   16.25
+  ],
+  [
+   11,
+   25,
+   22.85
+  ],
+  [
+   12,
+   17,
+   13.68
+  ],
+  [
+   13,
+   26,
+   13.83
+  ],
+  [
+   13,
+   23,
+   28.45
+  ],
+  [
+   14,
+   22,
+   8.18
+  ],
+  [
+   14,
+   27,
+   10.18
+  ],
+  [
+   14,
+   19,
+   14.01
+  ],
+  [
+   14,
+   28,
+   20.49
+  ],
+  [
+   15,
+   18,
+   7.42
+  ],
+  [
+   15,
+   24,
+   14.59
+  ],
+  [
+   15,
+   29,
+   26.52
+  ],
+  [
+   16,
+   20,
+   29.25
+  ],
+  [
+   18,
+   24,
+   17.45
+  ],
+  [
+   18,
+   21,
+   34.4
+  ],
+  [
+   18,
+   29,
+   20.83
+  ],
+  [
+   19,
+   22,
+   7.66
+  ],
+  [
+   19,
+   27,
+   18.91
+  ],
+  [
+   19,
+   26,
+   22.41
+  ],
+  [
+   21,
+   29,
+   14.36
+  ],
+  [
+   22,
+   27,
+   15.12
+  ],
+  [
+   23,
+   26,
+   18.39
+  ],
+  [
+   24,
+   30,
+   17.84
+  ],
+  [
+   25,
+   30,
+   22.6
+  ],
+  [
+   27,
+   28,
+   26.72
+  ]
+ ],
+ "parcels": [
+  {
+   "id": "P001",
+   "customer": 28,
+   "weight_kg": 3,
+   "priority": 1,
+   "deadline_hr": 40,
+   "value": 11
+  },
+  {
+   "id": "P002",
+   "customer": 29,
+   "weight_kg": 13,
+   "priority": 3,
+   "deadline_hr": 47,
+   "value": 30
+  },
+  {
+   "id": "P003",
+   "customer": 6,
+   "weight_kg": 1,
+   "priority": 2,
+   "deadline_hr": 35,
+   "value": 22
+  },
+  {
+   "id": "P004",
+   "customer": 21,
+   "weight_kg": 1,
+   "priority": 2,
+   "deadline_hr": 37,
+   "value": 22
+  },
+  {
+   "id": "P005",
+   "customer": 15,
+   "weight_kg": 12,
+   "priority": 5,
+   "deadline_hr": 20,
+   "value": 55
+  },
+  {
+   "id": "P006",
+   "customer": 29,
+   "weight_kg": 1,
+   "priority": 5,
+   "deadline_hr": 4,
+   "value": 57
+  },
+  {
+   "id": "P007",
+   "customer": 14,
+   "weight_kg": 15,
+   "priority": 2,
+   "deadline_hr": 17,
+   "value": 25
+  },
+  {
+   "id": "P008",
+   "customer": 23,
+   "weight_kg": 11,
+   "priority": 1,
+   "deadline_hr": 9,
+   "value": 16
+  },
+  {
+   "id": "P009",
+   "customer": 30,
+   "weight_kg": 12,
+   "priority": 1,
+   "deadline_hr": 19,
+   "value": 15
+  },
+  {
+   "id": "P010",
+   "customer": 21,
+   "weight_kg": 5,
+   "priority": 4,
+   "deadline_hr": 20,
+   "value": 45
+  },
+  {
+   "id": "P011",
+   "customer": 8,
+   "weight_kg": 10,
+   "priority": 1,
+   "deadline_hr": 23,
+   "value": 14
+  },
+  {
+   "id": "P012",
+   "customer": 11,
+   "weight_kg": 1,
+   "priority": 1,
+   "deadline_hr": 17,
+   "value": 15
+  },
+  {
+   "id": "P013",
+   "customer": 2,
+   "weight_kg": 2,
+   "priority": 5,
+   "deadline_hr": 30,
+   "value": 53
+  },
+  {
+   "id": "P014",
+   "customer": 15,
+   "weight_kg": 13,
+   "priority": 4,
+   "deadline_hr": 20,
+   "value": 45
+  },
+  {
+   "id": "P015",
+   "customer": 14,
+   "weight_kg": 7,
+   "priority": 3,
+   "deadline_hr": 4,
+   "value": 37
+  },
+  {
+   "id": "P016",
+   "customer": 9,
+   "weight_kg": 4,
+   "priority": 4,
+   "deadline_hr": 13,
+   "value": 46
+  },
+  {
+   "id": "P017",
+   "customer": 1,
+   "weight_kg": 8,
+   "priority": 5,
+   "deadline_hr": 33,
+   "value": 52
+  },
+  {
+   "id": "P018",
+   "customer": 20,
+   "weight_kg": 4,
+   "priority": 2,
+   "deadline_hr": 32,
+   "value": 23
+  },
+  {
+   "id": "P019",
+   "customer": 4,
+   "weight_kg": 6,
+   "priority": 2,
+   "deadline_hr": 6,
+   "value": 27
+  },
+  {
+   "id": "P020",
+   "customer": 11,
+   "weight_kg": 3,
+   "priority": 3,
+   "deadline_hr": 2,
+   "value": 38
+  },
+  {
+   "id": "P021",
+   "customer": 17,
+   "weight_kg": 5,
+   "priority": 2,
+   "deadline_hr": 42,
+   "value": 21
+  },
+  {
+   "id": "P022",
+   "customer": 23,
+   "weight_kg": 4,
+   "priority": 5,
+   "deadline_hr": 26,
+   "value": 54
+  },
+  {
+   "id": "P023",
+   "customer": 29,
+   "weight_kg": 14,
+   "priority": 5,
+   "deadline_hr": 20,
+   "value": 55
+  },
+  {
+   "id": "P024",
+   "customer": 4,
+   "weight_kg": 4,
+   "priority": 3,
+   "deadline_hr": 5,
+   "value": 37
+  },
+  {
+   "id": "P025",
+   "customer": 6,
+   "weight_kg": 11,
+   "priority": 3,
+   "deadline_hr": 40,
+   "value": 31
+  },
+  {
+   "id": "P026",
+   "customer": 8,
+   "weight_kg": 9,
+   "priority": 3,
+   "deadline_hr": 5,
+   "value": 37
+  },
+  {
+   "id": "P027",
+   "customer": 4,
+   "weight_kg": 13,
+   "priority": 4,
+   "deadline_hr": 31,
+   "value": 43
+  },
+  {
+   "id": "P028",
+   "customer": 13,
+   "weight_kg": 15,
+   "priority": 3,
+   "deadline_hr": 31,
+   "value": 33
+  },
+  {
+   "id": "P029",
+   "customer": 7,
+   "weight_kg": 2,
+   "priority": 5,
+   "deadline_hr": 41,
+   "value": 51
+  },
+  {
+   "id": "P030",
+   "customer": 10,
+   "weight_kg": 14,
+   "priority": 5,
+   "deadline_hr": 14,
+   "value": 56
+  },
+  {
+   "id": "P031",
+   "customer": 1,
+   "weight_kg": 5,
+   "priority": 5,
+   "deadline_hr": 33,
+   "value": 52
+  },
+  {
+   "id": "P032",
+   "customer": 15,
+   "weight_kg": 12,
+   "priority": 3,
+   "deadline_hr": 23,
+   "value": 34
+  },
+  {
+   "id": "P033",
+   "customer": 17,
+   "weight_kg": 3,
+   "priority": 4,
+   "deadline_hr": 45,
+   "value": 40
+  },
+  {
+   "id": "P034",
+   "customer": 5,
+   "weight_kg": 13,
+   "priority": 3,
+   "deadline_hr": 3,
+   "value": 38
+  },
+  {
+   "id": "P035",
+   "customer": 24,
+   "weight_kg": 2,
+   "priority": 2,
+   "deadline_hr": 21,
+   "value": 24
+  },
+  {
+   "id": "P036",
+   "customer": 23,
+   "weight_kg": 8,
+   "priority": 4,
+   "deadline_hr": 32,
+   "value": 43
+  },
+  {
+   "id": "P037",
+   "customer": 9,
+   "weight_kg": 7,
+   "priority": 1,
+   "deadline_hr": 27,
+   "value": 14
+  },
+  {
+   "id": "P038",
+   "customer": 10,
+   "weight_kg": 3,
+   "priority": 4,
+   "deadline_hr": 48,
+   "value": 40
+  },
+  {
+   "id": "P039",
+   "customer": 6,
+   "weight_kg": 7,
+   "priority": 5,
+   "deadline_hr": 10,
+   "value": 56
+  },
+  {
+   "id": "P040",
+   "customer": 3,
+   "weight_kg": 15,
+   "priority": 4,
+   "deadline_hr": 11,
+   "value": 46
+  },
+  {
+   "id": "P041",
+   "customer": 4,
+   "weight_kg": 1,
+   "priority": 5,
+   "deadline_hr": 8,
+   "value": 57
+  },
+  {
+   "id": "P042",
+   "customer": 21,
+   "weight_kg": 10,
+   "priority": 5,
+   "deadline_hr": 39,
+   "value": 52
+  },
+  {
+   "id": "P043",
+   "customer": 18,
+   "weight_kg": 14,
+   "priority": 5,
+   "deadline_hr": 32,
+   "value": 53
+  },
+  {
+   "id": "P044",
+   "customer": 17,
+   "weight_kg": 8,
+   "priority": 2,
+   "deadline_hr": 39,
+   "value": 22
+  },
+  {
+   "id": "P045",
+   "customer": 10,
+   "weight_kg": 15,
+   "priority": 4,
+   "deadline_hr": 48,
+   "value": 40
+  },
+  {
+   "id": "P046",
+   "customer": 16,
+   "weight_kg": 4,
+   "priority": 2,
+   "deadline_hr": 19,
+   "value": 25
+  },
+  {
+   "id": "P047",
+   "customer": 11,
+   "weight_kg": 2,
+   "priority": 1,
+   "deadline_hr": 12,
+   "value": 16
+  },
+  {
+   "id": "P048",
+   "customer": 9,
+   "weight_kg": 4,
+   "priority": 5,
+   "deadline_hr": 2,
+   "value": 58
+  },
+  {
+   "id": "P049",
+   "customer": 24,
+   "weight_kg": 4,
+   "priority": 1,
+   "deadline_hr": 38,
+   "value": 12
+  },
+  {
+   "id": "P050",
+   "customer": 11,
+   "weight_kg": 12,
+   "priority": 2,
+   "deadline_hr": 21,
+   "value": 24
+  },
+  {
+   "id": "P051",
+   "customer": 15,
+   "weight_kg": 4,
+   "priority": 1,
+   "deadline_hr": 2,
+   "value": 18
+  },
+  {
+   "id": "P052",
+   "customer": 19,
+   "weight_kg": 6,
+   "priority": 1,
+   "deadline_hr": 47,
+   "value": 10
+  },
+  {
+   "id": "P053",
+   "customer": 20,
+   "weight_kg": 1,
+   "priority": 2,
+   "deadline_hr": 31,
+   "value": 23
+  },
+  {
+   "id": "P054",
+   "customer": 10,
+   "weight_kg": 13,
+   "priority": 4,
+   "deadline_hr": 34,
+   "value": 42
+  },
+  {
+   "id": "P055",
+   "customer": 24,
+   "weight_kg": 4,
+   "priority": 3,
+   "deadline_hr": 7,
+   "value": 37
+  },
+  {
+   "id": "P056",
+   "customer": 3,
+   "weight_kg": 13,
+   "priority": 3,
+   "deadline_hr": 9,
+   "value": 36
+  },
+  {
+   "id": "P057",
+   "customer": 6,
+   "weight_kg": 1,
+   "priority": 4,
+   "deadline_hr": 23,
+   "value": 44
+  },
+  {
+   "id": "P058",
+   "customer": 10,
+   "weight_kg": 15,
+   "priority": 4,
+   "deadline_hr": 12,
+   "value": 46
+  },
+  {
+   "id": "P059",
+   "customer": 10,
+   "weight_kg": 5,
+   "priority": 3,
+   "deadline_hr": 5,
+   "value": 37
+  },
+  {
+   "id": "P060",
+   "customer": 9,
+   "weight_kg": 1,
+   "priority": 4,
+   "deadline_hr": 35,
+   "value": 42
+  }
+ ]
+}

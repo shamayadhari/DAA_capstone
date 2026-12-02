@@ -1,0 +1,77 @@
+component,variant,size,value(sec or km)
+sorting,insertion sort,100,0.0004966500000023188
+sorting,insertion sort,500,0.007173524999998904
+sorting,insertion sort,1000,0.028347191999998245
+sorting,insertion sort,2000,0.11997753400000022
+sorting,insertion sort,4000,0.5063377560000077
+sorting,quick sort,100,0.00037072000000648586
+sorting,quick sort,500,0.0013759120000003122
+sorting,quick sort,1000,0.0022357550000009496
+sorting,quick sort,2000,0.004502543000000969
+sorting,quick sort,4000,0.011336877999994499
+sorting,merge sort,100,0.00019657500000391792
+sorting,merge sort,500,0.0012042719999953988
+sorting,merge sort,1000,0.00223726599999452
+sorting,merge sort,2000,0.005239290999995205
+sorting,merge sort,4000,0.01684315299999639
+sorting,Python sorted(),100,1.7305000000078508e-05
+sorting,Python sorted(),500,0.00010543599999834896
+sorting,Python sorted(),1000,0.00023011099999337148
+sorting,Python sorted(),2000,0.0005150610000015376
+sorting,Python sorted(),4000,0.0011882659999997713
+knapsack,vary n (W=100),50,0.000508010000004333
+knapsack,vary n (W=100),100,0.0009449189999912733
+knapsack,vary n (W=100),200,0.001792761999993786
+knapsack,vary n (W=100),400,0.00408597099999497
+knapsack,vary n (W=100),800,0.013534038000003079
+knapsack,vary W (n=200),50,0.0017013289999994186
+knapsack,vary W (n=200),100,0.002449430999988067
+knapsack,vary W (n=200),200,0.003705902999996624
+knapsack,vary W (n=200),400,0.007892613000009874
+knapsack,vary W (n=200),800,0.01842547300000774
+dijkstra,single source,100,6.660300000760344e-05
+dijkstra,25-stop matrix,100,0.001660959000005846
+dijkstra,single source,250,0.00015733499999726064
+dijkstra,25-stop matrix,250,0.0034135300000031066
+dijkstra,single source,500,0.0003369659999918895
+dijkstra,25-stop matrix,500,0.008553503999991108
+dijkstra,single source,1000,0.0007938859999967462
+dijkstra,25-stop matrix,1000,0.020058607999999367
+dijkstra,single source,1500,0.001242344999994316
+dijkstra,25-stop matrix,1500,0.030365537999998082
+tsp,nearest neighbour,5,5.590999990090495e-06
+tsp,NN + 2-opt,5,1.181900000801761e-05
+tsp_length_km,nearest neighbour,5,533.2299999999999
+tsp_length_km,NN + 2-opt,5,533.23
+tsp,nearest neighbour,10,8.860000008326097e-06
+tsp,NN + 2-opt,10,2.5488000005680078e-05
+tsp_length_km,nearest neighbour,10,721.86
+tsp_length_km,NN + 2-opt,10,699.86
+tsp,nearest neighbour,20,2.2618000002694316e-05
+tsp,NN + 2-opt,20,6.860000000585842e-05
+tsp_length_km,nearest neighbour,20,902.5199999999999
+tsp_length_km,NN + 2-opt,20,873.2900000000001
+tsp,nearest neighbour,40,6.657600000892216e-05
+tsp,NN + 2-opt,40,0.00037762699999177585
+tsp_length_km,nearest neighbour,40,1413.4099999999999
+tsp_length_km,NN + 2-opt,40,1186.65
+tsp,nearest neighbour,80,0.0002585080000017115
+tsp,NN + 2-opt,80,0.0016292659999948
+tsp_length_km,nearest neighbour,80,1874.8999999999994
+tsp_length_km,NN + 2-opt,80,1307.87
+pipeline_trip1,sort,12,1.473800000439951e-05
+pipeline_trip1,knapsack,12,4.057200000318062e-05
+pipeline_trip1,dijkstra,12,3.055499999504718e-05
+pipeline_trip1,tsp,12,5.452999999988606e-06
+pipeline_trip1,sort,60,0.00010384700000543035
+pipeline_trip1,knapsack,60,0.00038694300000940984
+pipeline_trip1,dijkstra,60,0.0002741189999966309
+pipeline_trip1,tsp,60,1.681900000960468e-05
+pipeline_trip1,sort,300,0.0008084239999988085
+pipeline_trip1,knapsack,300,0.0035299999999978127
+pipeline_trip1,dijkstra,300,0.002971799000007991
+pipeline_trip1,tsp,300,0.00011948499999903106
+pipeline_trip1,sort,1000,0.002468442999997933
+pipeline_trip1,knapsack,1000,0.028852028999992285
+pipeline_trip1,dijkstra,1000,0.025644697000004157
+pipeline_trip1,tsp,1000,0.0008021769999970729

@@ -1,0 +1,231 @@
+{
+ "depot": 0,
+ "coords": [
+  [
+   32.4,
+   15.1
+  ],
+  [
+   65.1,
+   7.2
+  ],
+  [
+   53.6,
+   36.6
+  ],
+  [
+   5.8,
+   50.7
+  ],
+  [
+   3.7,
+   43.4
+  ],
+  [
+   7.0,
+   9.1
+  ],
+  [
+   42.5,
+   82.7
+  ],
+  [
+   12.4,
+   22.3
+  ],
+  [
+   62.7,
+   94.8
+  ]
+ ],
+ "edges": [
+  [
+   0,
+   7,
+   24.94
+  ],
+  [
+   0,
+   5,
+   29.2
+  ],
+  [
+   0,
+   2,
+   39.04
+  ],
+  [
+   0,
+   1,
+   42.3
+  ],
+  [
+   1,
+   2,
+   32.01
+  ],
+  [
+   1,
+   7,
+   59.58
+  ],
+  [
+   2,
+   7,
+   45.5
+  ],
+  [
+   2,
+   6,
+   55.21
+  ],
+  [
+   2,
+   8,
+   59.96
+  ],
+  [
+   3,
+   4,
+   7.86
+  ],
+  [
+   3,
+   7,
+   31.86
+  ],
+  [
+   3,
+   5,
+   51.81
+  ],
+  [
+   3,
+   6,
+   49.61
+  ],
+  [
+   3,
+   8,
+   76.44
+  ],
+  [
+   4,
+   7,
+   24.06
+  ],
+  [
+   4,
+   5,
+   40.47
+  ],
+  [
+   5,
+   7,
+   17.0
+  ],
+  [
+   6,
+   8,
+   26.18
+  ]
+ ],
+ "parcels": [
+  {
+   "id": "P001",
+   "customer": 1,
+   "weight_kg": 15,
+   "priority": 5,
+   "deadline_hr": 13,
+   "value": 56
+  },
+  {
+   "id": "P002",
+   "customer": 5,
+   "weight_kg": 9,
+   "priority": 2,
+   "deadline_hr": 16,
+   "value": 25
+  },
+  {
+   "id": "P003",
+   "customer": 1,
+   "weight_kg": 1,
+   "priority": 2,
+   "deadline_hr": 37,
+   "value": 22
+  },
+  {
+   "id": "P004",
+   "customer": 8,
+   "weight_kg": 12,
+   "priority": 5,
+   "deadline_hr": 20,
+   "value": 55
+  },
+  {
+   "id": "P005",
+   "customer": 1,
+   "weight_kg": 14,
+   "priority": 1,
+   "deadline_hr": 29,
+   "value": 13
+  },
+  {
+   "id": "P006",
+   "customer": 4,
+   "weight_kg": 15,
+   "priority": 2,
+   "deadline_hr": 47,
+   "value": 20
+  },
+  {
+   "id": "P007",
+   "customer": 2,
+   "weight_kg": 15,
+   "priority": 1,
+   "deadline_hr": 44,
+   "value": 11
+  },
+  {
+   "id": "P008",
+   "customer": 1,
+   "weight_kg": 11,
+   "priority": 3,
+   "deadline_hr": 46,
+   "value": 30
+  },
+  {
+   "id": "P009",
+   "customer": 7,
+   "weight_kg": 4,
+   "priority": 3,
+   "deadline_hr": 20,
+   "value": 35
+  },
+  {
+   "id": "P010",
+   "customer": 1,
+   "weight_kg": 6,
+   "priority": 3,
+   "deadline_hr": 38,
+   "value": 32
+  },
+  {
+   "id": "P011",
+   "customer": 2,
+   "weight_kg": 1,
+   "priority": 2,
+   "deadline_hr": 2,
+   "value": 28
+  },
+  {
+   "id": "P012",
+   "customer": 8,
+   "weight_kg": 7,
+   "priority": 1,
+   "deadline_hr": 31,
+   "value": 13
+  }
+ ]
+}
